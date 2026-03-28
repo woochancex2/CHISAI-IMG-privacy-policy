@@ -6,7 +6,7 @@
     <title>CHISAI IMG Privacy Policy</title>
     <meta
       name="description"
-      content="Privacy Policy for CHISAI IMG, a local-first image export app."
+      content="Privacy Policy for CHISAI IMG, including local image handling and AdMob ad disclosure."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,14 +26,14 @@
             <h1 data-copy="ko" hidden>개인정보 처리방침</h1>
             <p class="hero-copy" data-copy="en">
               CHISAI IMG is a local-first image export app. This page explains
-              what the current app stores on your device, what happens when you
-              share an image, and what the app does not send to our own
-              servers.
+              what the current app stores on your device, what may happen
+              during sharing or ad delivery, and what the app does not send to
+              our own servers.
             </p>
             <p class="hero-copy" data-copy="ko" hidden>
               CHISAI IMG는 로컬 우선 이미지 내보내기 앱입니다. 이 페이지는
-              현재 앱이 기기 안에서 무엇을 저장하고, 공유 시 어떤 일이 일어나며,
-              어떤 데이터를 자체 서버로 보내지 않는지 설명합니다.
+              현재 앱이 기기 안에서 무엇을 저장하고, 공유나 광고 표시 시 어떤
+              데이터 흐름이 생길 수 있는지 설명합니다.
             </p>
           </div>
           <div class="language-switch" aria-label="Language switch">
@@ -48,8 +48,8 @@
           <div class="meta-card">
             <span class="meta-label" data-copy="en">Effective date</span>
             <span class="meta-label" data-copy="ko" hidden>시행일</span>
-            <strong data-copy="en">March 23, 2026</strong>
-            <strong data-copy="ko" hidden>2026년 3월 23일</strong>
+            <strong data-copy="en">March 28, 2026</strong>
+            <strong data-copy="ko" hidden>2026년 3월 28일</strong>
           </div>
           <div class="meta-card">
             <span class="meta-label" data-copy="en">Public policy URL</span>
@@ -106,6 +106,14 @@
               preserve originals, and Obsidian Mode
             </li>
             <li>App launch state such as whether onboarding was completed</li>
+            <li>
+              Local pacing state used to decide when an interstitial ad can
+              appear
+            </li>
+            <li>
+              Ad privacy consent state and related signals that may be stored
+              by the Google UMP SDK
+            </li>
           </ul>
           <ul data-copy="ko" hidden>
             <li>사용자가 직접 가져오기로 선택한 사진 이미지</li>
@@ -119,6 +127,8 @@
               Obsidian Mode
             </li>
             <li>온보딩 완료 여부 같은 앱 시작 상태</li>
+            <li>전면 광고 빈도 제어를 위한 로컬 처리 횟수 상태</li>
+            <li>Google UMP SDK가 저장할 수 있는 광고 개인정보 동의 상태 및 관련 신호</li>
           </ul>
         </article>
 
@@ -155,6 +165,11 @@
             Settings and onboarding state are also stored locally as JSON files
             so the app can restore your preferences on the next launch.
           </p>
+          <p data-copy="en">
+            In regions where ad privacy messaging applies, the Google User
+            Messaging Platform (UMP) SDK may also store consent state or
+            privacy choice signals on your device.
+          </p>
           <p data-copy="ko" hidden>
             내보낸 파일과 보관함 인덱스는 앱의 로컬 저장소에 남아 있다가,
             사용자가 삭제할 때 제거됩니다.
@@ -163,26 +178,62 @@
             설정과 온보딩 상태도 로컬 JSON 파일로 저장되어 다음 실행 때 다시
             사용됩니다.
           </p>
+          <p data-copy="ko" hidden>
+            광고 개인정보 메시지가 적용되는 지역에서는 Google User Messaging
+            Platform(UMP) SDK가 동의 상태나 개인정보 선택 신호를 기기 안에
+            저장할 수 있습니다.
+          </p>
         </article>
 
         <article class="policy-card">
-          <h2 data-copy="en">5. Accounts, Analytics, And Our Servers</h2>
-          <h2 data-copy="ko" hidden>5. 계정, 분석, 자체 서버</h2>
+          <h2 data-copy="en">5. Accounts, Ads, Analytics, And Our Servers</h2>
+          <h2 data-copy="ko" hidden>5. 계정, 광고, 분석, 자체 서버</h2>
           <p data-copy="en">
             The current CHISAI IMG build does not require a user account.
           </p>
           <p data-copy="en">
-            The current app code does not include a first-party cloud backend,
-            advertising SDK, or analytics SDK, and it does not intentionally
-            upload your images to our own servers during normal use.
+            The current app code does not include a first-party cloud backend
+            or first-party analytics server, and it does not intentionally
+            upload your edited images to CHISAI IMG servers during normal use.
+          </p>
+          <p data-copy="en">
+            The current build does include Google Mobile Ads SDK (AdMob). An
+            interstitial ad may appear at a natural pause after every 2
+            successful image exports.
+          </p>
+          <p data-copy="en">
+            During ad delivery and measurement, Google or its advertising
+            partners may process data such as the advertising identifier, IP
+            address, approximate device information, and app interaction
+            diagnostics in accordance with Google&apos;s policies and ad
+            settings.
+          </p>
+          <p data-copy="en">
+            Where required by region, you can reopen and change ad privacy
+            choices from the Privacy choices item in Settings.
           </p>
           <p data-copy="ko" hidden>
             현재 앱 빌드 기준으로 CHISAI IMG는 회원 계정을 요구하지 않습니다.
           </p>
           <p data-copy="ko" hidden>
-            현재 앱 코드에는 CHISAI IMG 자체 클라우드 백엔드, 광고 SDK, 분석
-            SDK가 포함되어 있지 않으며, 일반 사용 중 이미지를 자체 서버로
-            의도적으로 업로드하지 않습니다.
+            현재 앱 코드에는 CHISAI IMG 자체 클라우드 백엔드나 자체 분석 서버가
+            포함되어 있지 않으며, 일반 사용 중 편집 이미지를 CHISAI IMG 자체
+            서버로 의도적으로 업로드하지 않습니다.
+          </p>
+          <p data-copy="ko" hidden>
+            다만 현재 빌드에는 Google Mobile Ads SDK(AdMob)가 포함되어 있으며,
+            이미지 저장이 2회 누적될 때 자연스러운 전환 지점에서 전면 광고가
+            표시될 수 있습니다.
+          </p>
+          <p data-copy="ko" hidden>
+            광고 요청과 측정 과정에서 Google 또는 광고 파트너는 광고 식별자, IP
+            주소, 대략적 기기 정보, 앱 상호작용 진단 정보 같은 데이터를 처리할
+            수 있습니다. 이러한 데이터 처리는 Google의 정책과 광고 설정에 따라
+            이뤄집니다.
+          </p>
+          <p data-copy="ko" hidden>
+            관련 지역에서는 설정 화면의 개인정보 선택 항목을 통해 광고
+            개인정보 동의 선택을 다시 열어 변경할 수 있습니다.
           </p>
         </article>
 
